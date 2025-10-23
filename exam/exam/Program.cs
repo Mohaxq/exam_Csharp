@@ -31,7 +31,6 @@
                 answers[i].answerText = userInput;
             }
             double cnt = 0;
-            double correct = question.Length;
             for (int i = 0; i < ans.Length; i++)
             {
                 if(answers[i].answerText.Equals(ans[i], StringComparison.OrdinalIgnoreCase))
@@ -86,3 +85,4 @@
         }
     }
 }
+
